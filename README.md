@@ -16,7 +16,7 @@ A simple desktop GUI application that allows users to resolve domain names into 
 
 ## 🖥️ Demo
 
-![DNS Resolver Screenshot](assets/demo.png)  
+!https://github.com/Aartee05/DNSResolver/blob/main/dnsoutput.docx  
 *A screenshot of the DNS Resolver Tool GUI*
 
 ---
